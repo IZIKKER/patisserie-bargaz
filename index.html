@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PATISSERIE BARGAZ | باتيسري بركاز - أصالة الحلويات المغربية بخنيفرة</title>
+  <meta name="description" content="باتيسري بركاز بخنيفرة (شارع المسيرة أمالو اغريبن) - أرقى الحلويات المغربية التقليدية والعصرية: كعب لغزال، شباكية، غريبة، فقاص، بريوات، وحلويات بريستيج للمناسبات والأعراس. هاتف وواتساب: 0613730449">
+  <meta name="keywords" content="باتيسري بركاز, حلويات مغربية خنيفرة, كعب لغزال, شباكية, غريبة البهلة, فقاص بلدي, بريوات باللوز, Patisserie Bargaz Khenifra, حلويات المناسبات والأعراس">
+  
+  <!-- Favicon / Brand Icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥐</text></svg>">
+
+  <!-- Google Fonts: Cairo, Amiri, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info">
+        <span><i class="fa-solid fa-location-dot"></i> <span data-i18n="top_address">خنيفرة: شارع المسيرة أمالو اغريبن</span></span>
+        <span class="divider">|</span>
+        <span><i class="fa-solid fa-clock"></i> <span data-i18n="top_hours">مفتوح يومياً: 08:00 - 22:00</span></span>
+      </div>
+      <div class="top-actions">
+        <a href="https://wa.me/212613730449" target="_blank" class="top-phone">
+          <i class="fa-brands fa-whatsapp text-whatsapp"></i> <span>0613730449</span>
+        </a>
+        <div class="lang-switch-wrap">
+          <button id="langToggleBtn" class="lang-btn" aria-label="Changer de langue">
+            <i class="fa-solid fa-globe"></i> <span id="currentLangLabel">Français</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="main-header" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        <div class="logo-emblem">
+          <i class="fa-solid fa-crown"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name-fr">PATISSERIE BARGAZ</span>
+          <span class="brand-name-ar">حلويات بركاز</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-item active" data-i18n="nav_home">الرئيسية</a>
+        <a href="#menu" class="nav-item" data-i18n="nav_menu">قائمة الحلويات</a>
+        <a href="#tray-builder" class="nav-item highlight-link" data-i18n="nav_tray">صمم بلاطو الحلويات</a>
+        <a href="#about" class="nav-item" data-i18n="nav_about">أصالتنا وجودتنا</a>
+        <a href="#events" class="nav-item" data-i18n="nav_events">المناسبات والأعراس</a>
+        <a href="#contact" class="nav-item" data-i18n="nav_contact">الموقع والاتصال</a>
+      </nav>
+
+      <div class="header-cta-group">
+        <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2" target="_blank" class="btn btn-whatsapp-header">
+          <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_wa">اطلب عبر واتساب</span>
+        </a>
+        <button class="mobile-toggle-btn" id="mobileMenuBtn" aria-label="القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- LUXURIOUS HERO SECTION WITH CUSTOM GENERATED MOROCCAN BACKGROUND -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-media">
+      <img src="assets/images/hero_bg.jpg" alt="حلويات مغربية فاخرة باتيسري بركاز خنيفرة" class="hero-bg-img" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content-wrapper">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-award"></i>
+          <span data-i18n="hero_badge">أرقى الحلويات المغربية الأصيلة بخنيفرة</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-sub" data-i18n="hero_welcome">مرحباً بكم في</span>
+          <span class="title-main">PATISSERIE BARGAZ</span>
+          <span class="title-arabic">باتيسري بركاز</span>
+        </h1>
+
+        <p class="hero-description" data-i18n="hero_desc">
+          نأخذكم في رحلة من النكهات المغربية الملكية الأصيلة. تشكيلات ساحرة من كعب لغزال، الشباكية المعسلة، غريبة البهلة، الفقاص البلدي وحلويات البريستيج المحضرة بأجود أنواع اللوز البلدي، العسل الطبيعي الحر وماء الزهر المقطر.
+        </p>
+
+        <!-- Quick Value Highlights -->
+        <div class="hero-features-grid">
+          <div class="feature-tag">
+            <i class="fa-solid fa-wheat-awn"></i>
+            <span data-i18n="feat_1">لوز بلدي خالص 100%</span>
+          </div>
+          <div class="feature-tag">
+            <i class="fa-solid fa-jar"></i>
+            <span data-i18n="feat_2">عسل حر وزبدة ممتازة</span>
+          </div>
+          <div class="feature-tag">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+            <span data-i18n="feat_3">صنعة تقليدية متوارثة</span>
+          </div>
+          <div class="feature-tag">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span data-i18n="feat_4">تجهيز طلبيات الأعراس والمناسبات</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA" target="_blank" class="btn btn-primary btn-lg">
+            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="hero_btn_wa">طلب مباشر عبر واتساب (0613730449)</span>
+          </a>
+          <a href="#menu" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-utensils"></i> <span data-i18n="hero_btn_menu">استكشاف المنيو الكامل</span>
+          </a>
+          <a href="#tray-builder" class="btn btn-gold btn-lg">
+            <i class="fa-solid fa-box-open"></i> <span data-i18n="hero_btn_tray">صمم بلاطو الحلويات الخاص بك</span>
+          </a>
+        </div>
+
+        <!-- Address Bar in Hero -->
+        <div class="hero-address-card">
+          <div class="address-item">
+            <i class="fa-solid fa-location-crosshairs text-gold"></i>
+            <div>
+              <strong data-i18n="address_title">العنوان بالمحل:</strong>
+              <span data-i18n="address_val">شارع المسيرة أمالو اغريبن، خنيفرة</span>
+            </div>
+          </div>
+          <div class="address-item">
+            <i class="fa-solid fa-phone-volume text-gold"></i>
+            <div>
+              <strong data-i18n="phone_title">الهاتف المباشر:</strong>
+              <a href="tel:0613730449" class="phone-link">0613730449</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Bottom Curve -->
+    <div class="hero-bottom-curve">
+      <svg viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+        <path d="M0,32L60,42.7C120,53,240,75,360,80C480,85,600,75,720,58.7C840,43,960,21,1080,21.3C1200,21,1320,43,1380,53.3L1440,64L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="var(--bg-cream)"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- STATS & EXPERIENCE BANNER -->
+  <section class="experience-strip">
+    <div class="container strip-grid">
+      <div class="strip-item">
+        <div class="strip-icon"><i class="fa-solid fa-gem"></i></div>
+        <div class="strip-text">
+          <h3 data-i18n="strip_1_h">جودة ملكية أصيلة</h3>
+          <p data-i18n="strip_1_p">مكونات طبيعية 100% بدون إضافات صناعية</p>
+        </div>
+      </div>
+      <div class="strip-item">
+        <div class="strip-icon"><i class="fa-solid fa-heart"></i></div>
+        <div class="strip-text">
+          <h3 data-i18n="strip_2_h">حب وإتقان الصنعة</h3>
+          <p data-i18n="strip_2_p">خبرة عريقة في إعداد أرقى الحلويات المغربية</p>
+        </div>
+      </div>
+      <div class="strip-item">
+        <div class="strip-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+        <div class="strip-text">
+          <h3 data-i18n="strip_3_h">تجهيز كل المناسبات</h3>
+          <p data-i18n="strip_3_p">أعراس، عقيقة، خطوبة، وحفلات شاي راقية</p>
+        </div>
+      </div>
+      <div class="strip-item">
+        <div class="strip-icon"><i class="fa-solid fa-comments"></i></div>
+        <div class="strip-text">
+          <h3 data-i18n="strip_4_h">تواصل وطلب فوري</h3>
+          <p data-i18n="strip_4_p">خدمة واتساب سريعة على الرقم 0613730449</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PASTRY MENU & CATALOG SECTION -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge" data-i18n="menu_badge">تشكيلة الإبداع والذوق الرفيع</span>
+        <h2 class="section-title" data-i18n="menu_title">قائمة حلويات باتيسري بركاز</h2>
+        <p class="section-subtitle" data-i18n="menu_subtitle">
+          اكتشفوا تشكيلتنا الفاخرة من الحلويات المغربية التقليدية والعصرية، المحضرة يومياً بكل حب وإتقان
+        </p>
+        <div class="title-ornament">
+          <span></span><i class="fa-solid fa-crown text-gold"></i><span></span>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="menu-filter-wrapper">
+        <div class="menu-filters" id="categoryFilters">
+          <button class="filter-btn active" data-category="all">
+            <i class="fa-solid fa-shapes"></i> <span data-i18n="cat_all">جميع التشكيلات</span>
+          </button>
+          <button class="filter-btn" data-category="almond">
+            <i class="fa-solid fa-leaf"></i> <span data-i18n="cat_almond">حلويات اللوز الفاخرة</span>
+          </button>
+          <button class="filter-btn" data-category="honey">
+            <i class="fa-solid fa-droplet"></i> <span data-i18n="cat_honey">المعسلات والشباكية</span>
+          </button>
+          <button class="filter-btn" data-category="traditional">
+            <i class="fa-solid fa-cookie"></i> <span data-i18n="cat_traditional">التقليدية والفقاص والغريبة</span>
+          </button>
+          <button class="filter-btn" data-category="prestige">
+            <i class="fa-solid fa-star"></i> <span data-i18n="cat_prestige">حلويات بريستيج عصرية</span>
+          </button>
+          <button class="filter-btn" data-category="savory">
+            <i class="fa-solid fa-pepper-hot"></i> <span data-i18n="cat_savory">المملحات والصابلي المالح</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Pastry Cards Grid -->
+      <div class="pastry-grid" id="pastryGrid">
+
+        <!-- 1. Kaab El Ghazal -->
+        <div class="pastry-card" data-category="almond" data-id="kaab_ghazal">
+          <div class="card-image-wrap">
+            <img src="assets/images/kaab_ghazal.jpg" alt="كعب لغزال ملكي باللوز البلدي" class="card-img" loading="lazy">
+            <div class="badge-tag best-seller" data-i18n="tag_signature">الأكثر طلباً ⭐</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('kaab_ghazal')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_almond">حلويات اللوز</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <h3 class="card-title" data-i18n="p1_title">كعب لغزال الملكي الفاسي</h3>
+            <p class="card-desc" data-i18n="p1_desc">
+              كعب غزال أصيل برقائق عجين رقيقة وشفافة، محشو بعقدة اللوز البلدي المعطر بماء الزهر المقطر والمسكة الحرة.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_almond_pure">لوز بلدي خالص</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_zhar">ماء زهر طبيعي</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p1_price">حسب الكيلوغرام</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(كعب%20لغزال%20الملكي)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Chebakia -->
+        <div class="pastry-card" data-category="honey" data-id="chebakia">
+          <div class="card-image-wrap">
+            <img src="assets/images/chebakia.jpg" alt="شباكية مغربية بلدية بالعسل الحر" class="card-img" loading="lazy">
+            <div class="badge-tag royal" data-i18n="tag_honey">عسل طبيعي حر 🍯</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('chebakia')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_honey">معسلات أصيلة</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <h3 class="card-title" data-i18n="p2_title">الشباكية البلدية باللوز والزنجلان</h3>
+            <p class="card-desc" data-i18n="p2_desc">
+              شباكية مجعبة، شاربة العسل الحر، هشة ومعلكة، متبلة بالقرفة والنافع وحبة حلاوة ومزينة بأجود أنواع الزنجلان المحمص.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_honey_pure">عسل حر 100%</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_sesame">زنجلان محمص ولوز</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p2_price">حسب الكيلوغرام</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(الشباكية%20البلدية%20بالعسل%20الحر)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Ghoriba Bahla -->
+        <div class="pastry-card" data-category="traditional" data-id="ghoriba_bahla">
+          <div class="card-image-wrap">
+            <img src="assets/images/ghoriba_bahla.jpg" alt="غريبة البهلة المشققة البلدية" class="card-img" loading="lazy">
+            <div class="badge-tag traditional" data-i18n="tag_tradition">نكهة زمان الأصيلة</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('ghoriba_bahla')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_traditional">حلويات تقليدية</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <h3 class="card-title" data-i18n="p3_title">غريبة البهلة المشققة باللوز والزنجلان</h3>
+            <p class="card-desc" data-i18n="p3_desc">
+              غريبة بهلة مشققة ومقرمشة تذوب في الفم، محضرة بالزبدة الممتازة واللوز المهرمش والزنجلان بنكهة تقليدية لا تقاوم.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_butter">زبدة بلدية ممتازة</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_roasted_almond">لوز محمص مهرمش</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p3_price">حسب الكيلوغرام</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(غريبة%20البهلة%20المشققة)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Fekkas Beldi -->
+        <div class="pastry-card" data-category="traditional" data-id="fekkas">
+          <div class="card-image-wrap">
+            <img src="assets/images/hero_bg.jpg" alt="الفقاص البلدي باللوز والنافع" class="card-img" loading="lazy">
+            <div class="badge-tag classic" data-i18n="tag_crunch">مقرمش ولذيذ ☕</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('fekkas')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_traditional">حلويات تقليدية</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <h3 class="card-title" data-i18n="p4_title">الفقاص البلدي الفاسي باللوز والنافع</h3>
+            <p class="card-desc" data-i18n="p4_desc">
+              الفقاص المغربي المقرمش بحبات اللوز الكاملة المحمصة وحبوب النافع وحبة حلاوة، رفيق شاي المساء وجلسات الضيافة.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_whole_almond">حبات لوز كاملة</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_anise">نافع وزنجلان بلدي</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p4_price">حسب الكيلوغرام</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(الفقاص%20البلدي%20باللوز)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Briouat Louz -->
+        <div class="pastry-card" data-category="almond" data-id="briouat">
+          <div class="card-image-wrap">
+            <img src="assets/images/hero_bg.jpg" alt="بريوات اللوز معسلين" class="card-img" loading="lazy">
+            <div class="badge-tag royal" data-i18n="tag_almond_honey">لوز وعسل حر ✨</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('briouat')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_almond">حلويات اللوز</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <h3 class="card-title" data-i18n="p5_title">بريوات اللوز المقرمشة والمعسلة</h3>
+            <p class="card-desc" data-i18n="p5_desc">
+              مثلثات الورقة الذهبية المقرمشة والمحشوة بعقدة اللوز البلدي المتبلة بماء الزهر والقرفة، معسلة بأجود أنواع العسل الطبيعي.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_almond_pure">لوز بلدي مطحون</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_honey_pure">عسل حر مصفى</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p5_price">حسب الكيلوغرام</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(بريوات%20اللوز%20المعسلة)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Mhancheh Louz -->
+        <div class="pastry-card" data-category="almond" data-id="mhancheh">
+          <div class="card-image-wrap">
+            <img src="assets/images/kaab_ghazal.jpg" alt="محنشة اللوز الملكية" class="card-img" loading="lazy">
+            <div class="badge-tag royal" data-i18n="tag_festive">للمناسبات والأفراح 👑</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('mhancheh')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_almond">حلويات اللوز</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <h3 class="card-title" data-i18n="p6_title">المحنشة الملكية باللوز والقرفة</h3>
+            <p class="card-desc" data-i18n="p6_desc">
+              محنشة لوز دائرية ملفوفة بعناية فائقة بورقة البسطيلة الرقيقة، مزينة بالسكر الصقيل، القرفة واللوز ايفيلي المحمص.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_almond_flaked">لوز ايفيلي وعقدة</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_cinnamon">قرفة بلدية معطرة</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p6_price">حسب الحجم والوزن</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(المحنشة%20الملكية%20باللوز)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Prestige Modern Sweets -->
+        <div class="pastry-card" data-category="prestige" data-id="prestige">
+          <div class="card-image-wrap">
+            <img src="assets/images/kaab_ghazal.jpg" alt="حلويات بريستيج عصرية فاخرة" class="card-img" loading="lazy">
+            <div class="badge-tag modern" data-i18n="tag_prestige">لمسة عصرية راقية 💎</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('prestige')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_prestige">حلويات بريستيج</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <h3 class="card-title" data-i18n="p7_title">تشكيلة حلويات بريستيج عصرية</h3>
+            <p class="card-desc" data-i18n="p7_desc">
+              ابتكارات راقية تجمع بين نكهة اللوز والبيستاش والشوكولاتة البلجيكية الفاخرة وورق الذهب الغذائي لتقديم راقٍ في المناسبات.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_choc_belgian">شوكولاتة فاخرة وبيستاش</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_gold_leaf">تزيين راقٍ وورق الذهب</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p7_price">حسب البلاطو/النوع</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(تشكيلة%20حلويات%20بريستيج)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Mamlahat & Savory -->
+        <div class="pastry-card" data-category="savory" data-id="savory">
+          <div class="card-image-wrap">
+            <img src="assets/images/ghoriba_bahla.jpg" alt="تشكيلة صابلي ومملحات الكوكتيل" class="card-img" loading="lazy">
+            <div class="badge-tag savory" data-i18n="tag_savory">مقبلات ومملحات 🥐</div>
+            <div class="card-hover-overlay">
+              <button class="btn-quick-view" onclick="openDetailsModal('savory')" aria-label="عرض التفاصيل">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="btn_details">تكبير والتفاصيل</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header-meta">
+              <span class="category-pill" data-i18n="pill_savory">مملحات وكوكتيل</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <h3 class="card-title" data-i18n="p8_title">بلاطو صابلي مالح ومملحات فاخرة</h3>
+            <p class="card-desc" data-i18n="p8_desc">
+              تشكيلة متنوعة من الصابلي المالح بالجبن والأعشاب المنسمة، ميني بيتزا بريستيج ومملحات راقية لبوفيهات الشاي والاستقبال.
+            </p>
+            <div class="card-ingredients">
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_cheese">أجبان ممتازة وتوابل</span></span>
+              <span><i class="fa-solid fa-check text-gold"></i> <span data-i18n="ing_cocktail">أشكال كوكتيل متنوعة</span></span>
+            </div>
+            <div class="card-footer-action">
+              <div class="price-box">
+                <span class="price-label" data-i18n="price_from">السعر:</span>
+                <span class="price-value" data-i18n="p8_price">حسب التشكيلة</span>
+              </div>
+              <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20(بلاطو%20المملحات%20والصابلي%20المالح)" target="_blank" class="btn btn-order-card">
+                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_now">اطلب عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE CUSTOM TRAY BUILDER (صمم بلاطو الحلويات الخاص بك) -->
+  <section class="tray-builder-section" id="tray-builder">
+    <div class="container">
+      <div class="builder-card">
+        <div class="builder-header text-center">
+          <span class="badge-accent" data-i18n="tray_badge">خدمة التخصيص الحصرية</span>
+          <h2 class="builder-title" data-i18n="tray_title">صمم بلاطو / علبة الحلويات حسب ذوقك</h2>
+          <p class="builder-desc" data-i18n="tray_desc">
+            اختر حجم العلبة والحلويات المفضلة لديك لنقوم بتجهيز بلاطو ملكي أنيق وإرسال تفاصيل طلبك مباشرة للواتساب!
+          </p>
+        </div>
+
+        <form id="trayForm" class="builder-form" onsubmit="event.preventDefault(); sendCustomTrayOrder();">
+          <!-- Step 1: Select Size/Type -->
+          <div class="form-step">
+            <label class="step-label">
+              <span class="step-num">1</span>
+              <span data-i18n="tray_step1">اختر حجم أو نوع البلاطو:</span>
+            </label>
+            <div class="tray-options-grid">
+              <label class="tray-option-card active">
+                <input type="radio" name="traySize" value="1 كغ (بلاطو مشكل)" checked>
+                <div class="option-content">
+                  <i class="fa-solid fa-box"></i>
+                  <strong>1 كغ</strong>
+                  <span data-i18n="tray_size_1">بلاطو ضيافة مشكل</span>
+                </div>
+              </label>
+
+              <label class="tray-option-card">
+                <input type="radio" name="traySize" value="2 كغ (بلاطو ملكي)">
+                <div class="option-content">
+                  <i class="fa-solid fa-boxes-stacked"></i>
+                  <strong>2 كغ</strong>
+                  <span data-i18n="tray_size_2">بلاطو مناسبات ملكي</span>
+                </div>
+              </label>
+
+              <label class="tray-option-card">
+                <input type="radio" name="traySize" value="3 كغ فأكثر (صينية أفراح)">
+                <div class="option-content">
+                  <i class="fa-solid fa-crown"></i>
+                  <strong>3 كغ +</strong>
+                  <span data-i18n="tray_size_3">صينية أعراس وأفراح فاخرة</span>
+                </div>
+              </label>
+
+              <label class="tray-option-card">
+                <input type="radio" name="traySize" value="بوكس هدايا بريستيج (Coffret Cadeau)">
+                <div class="option-content">
+                  <i class="fa-solid fa-gift"></i>
+                  <strong>Coffret</strong>
+                  <span data-i18n="tray_size_4">علبة هدايا بريستيج</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 2: Check desired pastry varieties -->
+          <div class="form-step">
+            <label class="step-label">
+              <span class="step-num">2</span>
+              <span data-i18n="tray_step2">اختر أنواع الحلويات المطلوبة داخل البلاطو:</span>
+            </label>
+            <div class="sweets-checkbox-grid">
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="كعب لغزال ملكي" checked>
+                <span><i class="fa-solid fa-check"></i> كعب لغزال الملكي</span>
+              </label>
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="شباكية بلدية بالعسل" checked>
+                <span><i class="fa-solid fa-check"></i> شباكية بلدية بالعسل الحر</span>
+              </label>
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="غريبة البهلة المشققة" checked>
+                <span><i class="fa-solid fa-check"></i> غريبة البهلة المشققة</span>
+              </label>
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="الفقاص البلدي باللوز" checked>
+                <span><i class="fa-solid fa-check"></i> الفقاص البلدي باللوز</span>
+              </label>
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="بريوات اللوز معسلين">
+                <span><i class="fa-solid fa-check"></i> بريوات اللوز معسلين</span>
+              </label>
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="محنشة اللوز">
+                <span><i class="fa-solid fa-check"></i> محنشة اللوز</span>
+              </label>
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="حلويات بريستيج بالشوكولاتة">
+                <span><i class="fa-solid fa-check"></i> حلويات بريستيج عصرية</span>
+              </label>
+              <label class="sweet-check-item">
+                <input type="checkbox" name="sweets" value="مملحات وصابلي مالح">
+                <span><i class="fa-solid fa-check"></i> صابلي مالح ومملحات</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 3: Customer Details & Occasion -->
+          <div class="form-step">
+            <label class="step-label">
+              <span class="step-num">3</span>
+              <span data-i18n="tray_step3">معلومات إضافية وموعد الاستلام:</span>
+            </label>
+            <div class="form-inputs-row">
+              <div class="input-group">
+                <label for="custName" data-i18n="lbl_name">الاسم الكريم:</label>
+                <input type="text" id="custName" placeholder="مثال: ذ. محمد / لالة فاطمة" required>
+              </div>
+              <div class="input-group">
+                <label for="custOccasion" data-i18n="lbl_occasion">المناسبة (اختياري):</label>
+                <select id="custOccasion">
+                  <option value="ضيافة عائلية">ضيافة عائلية وشاي</option>
+                  <option value="عرس / حفل زفاف">عرس / حفل زفاف</option>
+                  <option value="خطوبة">حفل خطوبة</option>
+                  <option value="عقيقة / سبوع">عقيقة / سبوع</option>
+                  <option value="هدية راقية">هدية راقية (Cadeau)</option>
+                  <option value="مناسبة أخرى">مناسبة أخرى</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label for="custNotes" data-i18n="lbl_notes">ملاحظات أو تاريخ الاستلام:</label>
+                <input type="text" id="custNotes" placeholder="تاريخ الاستلام بخنيفرة أو أي طلب خاص...">
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Button -->
+          <div class="builder-cta text-center">
+            <button type="submit" class="btn btn-whatsapp-submit btn-xl">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_submit_tray">إرسال الطلب المخصص للواتساب (0613730449)</span>
+            </button>
+            <p class="cta-note" data-i18n="tray_cta_note">
+              <i class="fa-solid fa-shield-halved"></i> سيتم فتح محادثة الواتساب فوراً مع باتيسري بركاز بتفاصيل طلبك للرد السريع والتأكيد.
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US & OUR HERITAGE (أصالتنا وسر صنعتنا) -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text-content">
+          <span class="section-badge" data-i18n="about_badge">أصالة خنيفرية عريقة</span>
+          <h2 class="section-title text-start" data-i18n="about_title">سر جودة حلويات باتيسري بركاز</h2>
+          <p class="about-lead" data-i18n="about_lead">
+            في قلب مدينة خنيفرة، بشارع المسيرة أمالو اغريبن، نعتز في <strong>PATISSERIE BARGAZ</strong> بتقديم أرقى ما أبدعته أنامل المعلمات والصناع التقليديين المغاربة.
+          </p>
+          
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="fa-solid fa-seedling"></i></div>
+              <div class="pillar-info">
+                <h4 data-i18n="pil_1_h">اللوز البلدي الخالص</h4>
+                <p data-i18n="pil_1_p">نعتمد حصرياً على اللوز المغربي البلدي ذو النكهة القوية والمذاق الغني الأصيل.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="fa-solid fa-droplet"></i></div>
+              <div class="pillar-info">
+                <h4 data-i18n="pil_2_h">ماء الزهر المقطر والعسل الحر</h4>
+                <p data-i18n="pil_2_p">نكهة الزهر الفاسي الأصيل والعسل النقي الطبيعي تمنح حلوياتنا طعماً مميزاً لا يُنسى.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="fa-solid fa-medal"></i></div>
+              <div class="pillar-info">
+                <h4 data-i18n="pil_3_h">إتقان ونظافة تامة</h4>
+                <p data-i18n="pil_3_p">معايير نظافة وجودة صارمة وتقديم في أرقى العلب والبلاطوات المناسبة للضيافة المغربية الرفيعة.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-action">
+            <a href="https://wa.me/212613730449" target="_blank" class="btn btn-primary">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_contact_us">تواصل معنا عبر واتساب</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-media">
+          <div class="media-stack">
+            <img src="assets/images/hero_bg.jpg" alt="جلسة شاي وحلويات مغربية فاخرة" class="main-about-img">
+            <div class="floating-badge-box">
+              <i class="fa-solid fa-crown text-gold"></i>
+              <div>
+                <strong>PATISSERIE BARGAZ</strong>
+                <span>خنيفرة - شارع المسيرة</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS & WEDDINGS SECTION (المناسبات والأعراس) -->
+  <section class="events-section" id="events">
+    <div class="container">
+      <div class="events-box">
+        <div class="events-content text-center">
+          <span class="badge-white" data-i18n="events_badge">خدمة المناسبات والأعراس</span>
+          <h2 class="events-title" data-i18n="events_title">نجعل مناسباتكم وأفراحكم ذكرى لا تُنسى</h2>
+          <p class="events-desc" data-i18n="events_desc">
+            نضع خبرتنا بين أيديكم لتجهيز أرقى بوفيهات الحلويات المغربية للأعراس، حفلات الخطوبة، العقيقة، والمؤتمرات بخنيفرة والنواحي مع تشكيلات مخصصة وتقديم راقٍ يليق بضيوفكم.
+          </p>
+
+          <div class="events-features">
+            <div class="ev-feat">
+              <i class="fa-solid fa-heart text-gold"></i>
+              <strong data-i18n="ev_f1">حلويات أعراس ملكية</strong>
+            </div>
+            <div class="ev-feat">
+              <i class="fa-solid fa-gift text-gold"></i>
+              <strong data-i18n="ev_f2">حفلات العقيقة والسبوع</strong>
+            </div>
+            <div class="ev-feat">
+              <i class="fa-solid fa-mug-hot text-gold"></i>
+              <strong data-i18n="ev_f3">بوفيهات شاي واستقبال</strong>
+            </div>
+            <div class="ev-feat">
+              <i class="fa-solid fa-truck text-gold"></i>
+              <strong data-i18n="ev_f4">توصيل وتنسيق احترافي</strong>
+            </div>
+          </div>
+
+          <div class="events-cta">
+            <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B7%D9%84%D8%A8%D9%8A%D8%A9%20%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20/%20%D8%B9%D8%B1%D8%B3" target="_blank" class="btn btn-gold btn-xl">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_book_event">حجز واستشارة طلبية مناسبة (0613730449)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION & CONTACT SECTION (الموقع والاتصال) -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge" data-i18n="contact_badge">مرحباً بكم في محلنا</span>
+        <h2 class="section-title" data-i18n="contact_title">الموقع ومعلومات الاتصال</h2>
+        <p class="section-subtitle" data-i18n="contact_subtitle">
+          نسعد دائماً بزيارتكم في محلنا بمدينة خنيفرة أو بالتواصل المباشر معنا للطلبيات والاستفسارات
+        </p>
+        <div class="title-ornament">
+          <span></span><i class="fa-solid fa-map-location-dot text-gold"></i><span></span>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Details Card -->
+        <div class="contact-info-card">
+          <div class="store-badge">
+            <i class="fa-solid fa-store"></i>
+            <div>
+              <h3>PATISSERIE BARGAZ</h3>
+              <p>باتيسري بركاز للحلويات المغربية</p>
+            </div>
+          </div>
+
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-content">
+                <strong data-i18n="c_address_lbl">العنوان:</strong>
+                <p data-i18n="c_address_val">شارع المسيرة أمالو اغريبن، خنيفرة، المغرب</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="info-content">
+                <strong data-i18n="c_wa_lbl">رقم الواتساب والطلبيات:</strong>
+                <p><a href="https://wa.me/212613730449" target="_blank" class="contact-link">0613730449 (+212 613-730449)</a></p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-content">
+                <strong data-i18n="c_phone_lbl">الهاتف المباشر:</strong>
+                <p><a href="tel:0613730449" class="contact-link">0613730449</a></p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="info-content">
+                <strong data-i18n="c_hours_lbl">أوقات العمل:</strong>
+                <p data-i18n="c_hours_val">مفتوح يومياً من الساعة 08:00 صباحاً إلى 22:00 مساءً</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta-buttons">
+            <a href="https://wa.me/212613730449" target="_blank" class="btn btn-whatsapp-full">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_chat_wa">محادثة واتساب سريعة</span>
+            </a>
+            <a href="tel:0613730449" class="btn btn-call-full">
+              <i class="fa-solid fa-phone"></i> <span data-i18n="btn_call_now">اتصال هاتفي مباشر</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Map / Location Box -->
+        <div class="map-card">
+          <div class="map-wrapper">
+            <!-- Google Map centered on Khenifra, Avenue Al Massira -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13382.428416629235!2d-5.6725893!3d32.9348931!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda3007b58797ddf%3A0x1d4715f6244f0b2f!2sKh%C3%A9nifra!5e0!3m2!1sfr!2sma!4v1700000000000!5m2!1sfr!2sma" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="موقع باتيسري بركاز خنيفرة">
+            </iframe>
+            <div class="map-tag-overlay">
+              <i class="fa-solid fa-map-pin text-gold"></i>
+              <span>شارع المسيرة أمالو اغريبن، خنيفرة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT DETAILS MODAL -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeDetailsModal()" aria-label="إغلاق">&times;</button>
+      <div class="modal-body-grid">
+        <div class="modal-image-col">
+          <img src="" alt="" id="modalImg" class="modal-img">
+        </div>
+        <div class="modal-info-col">
+          <span class="category-pill" id="modalCategory">حلويات مغربية</span>
+          <h3 class="modal-title" id="modalTitle">اسم الحلوى</h3>
+          <p class="modal-desc" id="modalDesc">وصف تفصيلي...</p>
+          
+          <div class="modal-ingredients-box">
+            <h4 data-i18n="modal_ing_title">المكونات الأساسية:</h4>
+            <ul id="modalIngredientsList">
+              <!-- dynamic -->
+            </ul>
+          </div>
+
+          <div class="modal-actions">
+            <a href="#" id="modalWaBtn" target="_blank" class="btn btn-whatsapp-submit">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_order_this">طلب هذا الصنف عبر واتساب</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="brand-text">
+          <span class="brand-name-fr text-gold">PATISSERIE BARGAZ</span>
+          <span class="brand-name-ar">حلويات بركاز</span>
+        </div>
+        <p class="footer-bio" data-i18n="footer_bio">
+          وجهتكم الأولى لأرقى الحلويات المغربية التقليدية والعصرية بمدينة خنيفرة. أصالة المذاق، نقاء المكونات، وتقديم ملكي يليق بجميع مناسباتكم.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-i18n="f_links_title">روابط سريعة</h4>
+        <ul>
+          <li><a href="#hero" data-i18n="nav_home">الرئيسية</a></li>
+          <li><a href="#menu" data-i18n="nav_menu">قائمة الحلويات</a></li>
+          <li><a href="#tray-builder" data-i18n="nav_tray">صمم بلاطو الحلويات</a></li>
+          <li><a href="#about" data-i18n="nav_about">أصالتنا وجودتنا</a></li>
+          <li><a href="#events" data-i18n="nav_events">المناسبات والأعراس</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4 data-i18n="f_contact_title">الاتصال والموقع</h4>
+        <p><i class="fa-solid fa-location-dot text-gold"></i> <span data-i18n="top_address">شارع المسيرة أمالو اغريبن، خنيفرة</span></p>
+        <p><i class="fa-brands fa-whatsapp text-whatsapp"></i> <a href="https://wa.me/212613730449" target="_blank">0613730449</a></p>
+        <p><i class="fa-solid fa-phone text-gold"></i> <a href="tel:0613730449">0613730449</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 PATISSERIE BARGAZ - جميع الحقوق محفوظة | Tous droits réservés.</p>
+        <p class="developer-credit">Patisserie Marocaine Traditionnelle & Moderne - Khénifra</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON WITH PULSE -->
+  <a href="https://wa.me/212613730449?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A8%D8%B1%D9%83%D8%A7%D8%B2%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA" 
+     class="floating-whatsapp" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="تواصل معنا عبر واتساب 0613730449">
+    <div class="wa-tooltip" data-i18n="wa_tooltip">طلب مباشر عبر واتساب</div>
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="pulse-ring"></span>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
